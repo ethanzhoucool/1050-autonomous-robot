@@ -35,6 +35,8 @@ Install via Arduino Library Manager:
 
 Connect via USB serial at 115200 baud:
 
+Latitude and longitude are decimal degrees (e.g. `WP 43.4723 -80.5449`).
+
 | Command | Description |
 |---|---|
 | `WP <lat> <lng>` | Add a waypoint (up to 50, stored in EEPROM) |
